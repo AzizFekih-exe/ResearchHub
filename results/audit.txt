@@ -1,0 +1,29 @@
+Users, papers, bookmarks, density 5551 16980 204986 0.002174779785855497
+Papers per user count    5551.000000
+mean       36.927761
+std        42.081354
+min        10.000000
+25%        14.000000
+50%        22.000000
+75%        40.000000
+95%       123.500000
+99%       222.000000
+max       403.000000
+dtype: float64
+Empty fields doc.id          0
+title           0
+citeulike.id    0
+raw.title       0
+raw.abstract    0
+dtype: int64
+Repeated values after first doc.id           0
+title            0
+citeulike.id     0
+raw.title        0
+raw.abstract    15
+dtype: int64
+Repeated interactions 0
+Papers without tags 3461
+Most frequent tags by paper [('review', 1735), ('bioinformatics', 1522), ('network', 1391), ('evolution', 1373), ('networks', 1200), ('software', 1015), ('genomics', 993), ('genome', 805), ('statistics', 755), ('analysis', 740), ('methods', 708), ('theory', 695), ('protein', 693), ('thesis', 683), ('model', 680), ('human', 654), ('expression', 649), ('social', 640), ('algorithm', 620), ('learning', 578)]
+Abstracts above 6000 chars 57
+Papers with no bookmarks 0

@@ -1,0 +1,61 @@
+{
+  "selected": "balanced",
+  "weights": [
+    0.2,
+    0.4,
+    0.4
+  ],
+  "selection_metric": "NDCG@10",
+  "seed": 20261228,
+  "train_bookmarks": 127064,
+  "validation_bookmarks": 38961,
+  "test_bookmarks": 38961,
+  "users": 5551,
+  "candidate_weights": {
+    "content": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "collaborative": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "hybrid": [
+      0.5,
+      0.5,
+      0.0
+    ],
+    "item": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "dual_cf": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "balanced": [
+      0.2,
+      0.4,
+      0.4
+    ],
+    "user_heavy": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "item_heavy": [
+      0.1,
+      0.2,
+      0.7
+    ],
+    "text_item": [
+      0.3,
+      0.0,
+      0.7
+    ]
+  }
+}

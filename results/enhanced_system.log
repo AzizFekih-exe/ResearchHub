@@ -1,0 +1,6 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 9
+    mode   mmr  median_ms     p95_ms  requests_per_second  process_rss_mib
+  hybrid False  18.115265  45.157157            46.163960       258.945312
+  hybrid  True  18.540279  57.481151            35.478530       258.957031
+enhanced False  38.357841  94.825469            22.127316       258.988281
+enhanced  True  41.043375 111.137889            19.393323       258.996094

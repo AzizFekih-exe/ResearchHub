@@ -1,0 +1,11 @@
+    metric  difference       low      high
+0     ndcg    0.006058  0.004641  0.007508
+1   recall    0.006290  0.003803  0.008897
+2      ild    0.018815  0.018351  0.019299
+3  novelty   -0.071239 -0.076539 -0.066274
+Unseen profiles 1110                      precision    recall      ndcg        ap        rr      rr10
+model                                                                           
+no_history            0.006036  0.009503  0.009755  0.004616  0.027777  0.020664
+pop_excluding_seed    0.006036  0.009503  0.009755  0.004616  0.027787  0.020664
+single_seed_content   0.020090  0.046936  0.038891  0.019727  0.083187  0.071180
+single_seed_hybrid    0.033694  0.071790  0.061916  0.032277  0.121314  0.108332

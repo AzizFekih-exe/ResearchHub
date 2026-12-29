@@ -1,0 +1,17 @@
+data/
+*.db*
+__pycache__/
+.venv/
+.ruff_cache/
+.env
+*.db
+*.db-*
+frontend/node_modules/
+
+.env.*
+!.env.example
+*.sqlite*
+*.db*
+*.pem
+*.key
+results/local_system.csv

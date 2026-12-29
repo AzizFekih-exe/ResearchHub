@@ -1,0 +1,10 @@
+   metric   challenger     reference    delta    ci_low  ci_high
+precision     balanced collaborative 0.003783  0.002198 0.005260
+precision selected_mmr    hybrid_mmr 0.005549  0.003765 0.007405
+precision selected_mmr      balanced 0.001567  0.000612 0.002612
+   recall     balanced collaborative 0.010261  0.006632 0.013708
+   recall selected_mmr    hybrid_mmr 0.000898 -0.003151 0.004985
+   recall selected_mmr      balanced 0.001473 -0.000779 0.003939
+     ndcg     balanced collaborative 0.009751  0.007140 0.012601
+     ndcg selected_mmr    hybrid_mmr 0.008627  0.005556 0.011633
+     ndcg selected_mmr      balanced 0.001272  0.000060 0.002535

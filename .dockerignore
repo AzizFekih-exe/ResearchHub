@@ -1,0 +1,16 @@
+.venv
+__pycache__
+*.db
+*.db-*
+.env
+.git
+data
+frontend/node_modules
+
+.env.*
+!.env.example
+*.sqlite*
+*.db*
+*.pem
+*.key
+results/local_system.csv
